@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="اتحاد طلاب جامعة الإسكندرية الأهلية — بوابة الطلبة، الأنشطة، الفعاليات، والخدمات" />
+    <title>اتحاد طلاب جامعة الإسكندرية الأهلية — ANU Student Union</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1dOXcD+O7x5XKJ2gXN+9AJtKz6+DKw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/css/glightbox.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="theme-color" content="#0f4c81">
+  </head>
+  <body>
+    <div class="scroll-progress"><div class="scroll-progress-bar"></div></div>
+
+    <header class="site-header glass" id="navbar">
+      <div class="header-inner container">
+        <a class="brand" href="#home">
+          <img src="assets/images/logo.png" alt="ANU Logo" class="brand-logo" />
+          <div class="brand-text">
+            <div class="brand-title" data-i18n-siteName>اتحاد طلاب جامعة الإسكندرية الأهلية</div>
+            <div class="brand-sub">Alexandria National University Student Union</div>
+          </div>
+        </a>
+
+        <nav class="nav" id="nav-links">
+          <a href="#home" data-i18n-nav="home">الرئيسية</a>
+          <a href="#about" data-i18n-nav="about">عن الاتحاد</a>
+          <a href="#board" data-i18n-nav="board">المجلس</a>
+          <a href="#clubs" data-i18n-nav="clubs">الأندية</a>
+          <a href="#events" data-i18n-nav="events">الفعاليات</a>
+          <a href="#gallery" data-i18n-nav="gallery">المعرض</a>
+          <a href="#contact" data-i18n-nav="contact">تواصل</a>
+        </nav>
+
+        <div class="header-actions">
+          <select id="language-select" class="language-select" aria-label="language">
+            <option value="ar">العربية</option>
+            <option value="en">English</option>
+          </select>
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+          <button id="hamburger" class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero" aria-label="Hero" data-section>
+        <div class="hero-bg"></div>
+        <div class="container hero-inner">
+          <div class="hero-left">
+            <h1 class="hero-title" data-i18n-siteName>اتحاد طلاب جامعة الإسكندرية الأهلية</h1>
+            <p class="hero-sub">منصة طلابية حديثة لدعم الأنشطة، الفعاليات، والخدمات الطلابية.</p>
+            <div class="hero-cta">
+              <a id="hero-cta-primary" href="#services" class="btn primary" data-i18n-hero-cta>انضم الآن</a>
+              <a id="hero-cta-secondary" href="#about" class="btn ghost">المزيد</a>
+            </div>
+
+            <div class="stats-row">
+              <div class="stat" aria-hidden>
+                <div class="stat-number" data-counter="8500">0</div>
+                <div class="stat-label">عدد الطلاب</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number" data-counter="24">0</div>
+                <div class="stat-label">الأندية</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number" data-counter="120">0</div>
+                <div class="stat-label">الفعاليات</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="card hero-card reveal">
+              <div class="card-media" id="hero-media"></div>
+              <div class="card-body">
+                <h3>أحدث الفعاليات</h3>
+                <div class="event-preview" id="hero-events"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="#about" class="scroll-down" aria-hidden><span></span></a>
+      </section>
+
+      <section id="about" class="section about reveal">
+        <div class="container">
+          <div class="section-header">
+            <h2>عن اتحاد الطلاب</h2>
+            <p>رؤية، رسالة، وقيم الاتحاد مع سجل إنجازاته عبر السنوات.</p>
+          </div>
+          <div class="about-grid">
+            <div class="about-card">
+              <h3>الرؤية</h3>
+              <p>قيادة طلابية مبتكرة تُمكّن الطلبة من المشاركة الفاعلة في المجتمع الجامعي.</p>
+            </div>
+            <div class="about-card">
+              <h3>الرسالة</h3>
+              <p>تنظيم الأنشطة، دعم المبادرات، وتقديم خدمات رقمية للطلاب.</p>
+            </div>
+            <div class="about-card timeline">
+              <h3>تاريخ الاتحاد</h3>
+              <ol>
+                <li><strong>2020</strong> تأسيس الاتحاد</li>
+                <li><strong>2022</strong> إطلاق مبادرات التطوع</li>
+                <li><strong>2024</strong> توسيع نطاق الأنشطة الرياضية والثقافية</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="board" class="section board reveal">
+        <div class="container">
+          <div class="section-header"><h2>مجلس الاتحاد</h2><p>فريق القيادة واللجان</p></div>
+          <div class="cards-grid board-grid" id="board-list">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+      </section>
+
+      <section id="clubs" class="section clubs reveal">
+        <div class="container">
+          <div class="section-header"><h2>الأندية والأنشطة</h2><p>انضم وشارك</p></div>
+          <div class="filters">
+            <button class="chip active" data-filter="all">الكل</button>
+            <button class="chip" data-filter="tech">تقنية</button>
+            <button class="chip" data-filter="culture">ثقافي</button>
+            <button class="chip" data-filter="sports">رياضي</button>
+          </div>
+          <div class="cards-grid" id="clubs-list"></div>
+        </div>
+      </section>
+
+      <section id="events" class="section events reveal">
+        <div class="container">
+          <div class="section-header"><h2>الفعاليات</h2><p>ابحث وسجل في الفعاليات القادمة</p></div>
+          <div class="events-controls">
+            <input id="event-search" placeholder="ابحث عن فعالية" />
+            <select id="event-filter"><option value="all">الكل</option><option value="academic">أكاديمية</option><option value="cultural">ثقافي</option><option value="sports">رياضي</option></select>
+          </div>
+          <div class="cards-grid" id="events-list"></div>
+        </div>
+      </section>
+
+      <section id="news" class="section news reveal">
+        <div class="container">
+          <div class="section-header"><h2>الأخبار والإعلانات</h2><p>آخر الأخبار من الاتحاد</p></div>
+          <div class="news-grid">
+            <article class="featured">
+              <h3>تهنئة للطالبة شهد على إنجازها الرياضي</h3>
+              <p>تفاصيل الخبر المميز هنا مع صورة مميزة.</p>
+            </article>
+            <div class="news-list">
+              <!-- grid list -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section gallery reveal">
+        <div class="container">
+          <div class="section-header"><h2>المعرض</h2><p>صور من فعاليات الاتحاد</p></div>
+          <div id="gallery-grid" class="gallery-grid"></div>
+        </div>
+      </section>
+
+      <section id="services" class="section services reveal">
+        <div class="container">
+          <div class="section-header"><h2>خدمات الطلاب</h2><p>النماذج الرقمية المتاحة</p></div>
+          <div class="services-grid">
+            <div class="service-card">تسجيل نشاط</div>
+            <div class="service-card">تقديم شكوى</div>
+            <div class="service-card">اقتراحات</div>
+            <div class="service-card">التسجيل في فعالية</div>
+            <div class="service-card">التطوع</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact reveal">
+        <div class="container contact-inner">
+          <div class="contact-form-wrap">
+            <h3>تواصل معنا</h3>
+            <form id="contact-form">
+              <div class="form-row"><input id="c-name" placeholder="الاسم الكامل" required /><input id="c-email" type="email" placeholder="البريد الإلكتروني" required /></div>
+              <textarea id="c-message" placeholder="رسالتك" required></textarea>
+              <div class="form-actions"><button class="btn primary" type="submit">إرسال</button></div>
+              <div class="form-success" aria-live="polite"></div>
+            </form>
+          </div>
+          <div class="contact-info">
+            <h4>العنوان</h4>
+            <p>جامعة الإسكندرية الأهلية — الإسكندرية، مصر</p>
+            <div class="socials"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div>
+            <div class="map-placeholder">خريطة Google (مكان لحجز الخريطة)</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Chatbot UI -->
+    <button id="chatbot-toggle" class="chatbot-toggle">🤖</button>
+    <div id="chatbot" class="chatbot">
+      <div class="chatbot-header"><div><strong>مساعد الاتحاد</strong><div class="chatbot-status" id="chatbot-status">مثبت</div></div><button id="chatbot-close" class="chatbot-close">✕</button></div>
+      <div id="chatbot-messages" class="chatbot-messages"></div>
+      <div class="chatbot-input-area"><textarea id="chatbot-input" placeholder="اكتب سؤالك هنا..."></textarea><button id="chatbot-send" class="chatbot-send">إرسال</button></div>
+    </div>
+
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/js/glightbox.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
+    <!-- Scroll progress bar -->
+    <div class="scroll-progress">
+      <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Navbar / Hero Header -->
+    <header class="navbar anu-header" id="navbar">
+      <div class="anu-header-bg"></div>
+
+      <div class="anu-header-inner">
+        <a href="#home" class="anu-brand">
+          <div class="anu-logo-wrap">
+            <!-- Use project logo -->
+            <img src="logo.jpg" alt="Alexandria National University Logo" class="anu-logo" />
+          </div>
+          <div class="anu-titles">
+            <div class="anu-title-ar" data-i18n="siteName">
+              اتحاد طلاب جامعة الإسكندرية الأهلية
+            </div>
+            <div class="anu-title-en">Alexandria National University Student Union</div>
+          </div>
+        </a>
+
+        <nav class="nav-links anu-nav" id="nav-links">
+          <a href="#home" class="anu-nav-link" data-i18n="nav.home">الرئيسية</a>
+          <a href="#about" class="anu-nav-link" data-i18n="nav.union">اتحاد الطلاب</a>
+          <a href="#faculties" class="anu-nav-link">الكليات</a>
+          <a href="#activities" class="anu-nav-link" data-i18n="nav.activities">الأنشطة</a>
+          <a href="#sports" class="anu-nav-link" data-i18n="nav.sports">الفرق الرياضية</a>
+          <a href="#events" class="anu-nav-link" data-i18n="nav.events">الفعاليات</a>
+          <a href="#gallery" class="anu-nav-link" data-i18n="nav.gallery">المعرض</a>
+          <a href="#services" class="anu-nav-link" data-i18n="nav.services">خدمات الطلاب</a>
+          <a href="#ai" class="anu-nav-link" data-i18n="nav.ai">المساعد الذكي</a>
+          <a href="#contact" class="anu-nav-link" data-i18n="nav.contact">تواصل معنا</a>
+        </nav>
+
+        <div class="nav-actions anu-nav-actions">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+          <select id="language-select" class="language-select" aria-label="Language selector">
+            <option value="ar">العربية</option>
+            <option value="en">English</option>
+          </select>
+
+          <button class="anu-header-cta" type="button">
+            <span data-i18n="header.portal">بوابة الطالب</span>
+          </button>
+
+          <button class="hamburger anu-header-menu" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Header announcement bar -->
+      <div class="anu-announcement">
+        <div class="anu-announcement-pill">
+          <span class="anu-announcement-label" data-i18n="header.announcementLabel">إعلان</span>
+          <span class="anu-announcement-text" data-i18n="header.announcementText">عن الإفطار</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / Home -->
+      <section id="home" class="section hero">
+        <div class="hero-bg-animation"></div>
+        <div class="container hero-content">
+          <div class="hero-text">
+            <h1 data-i18n="hero.title">اتحاد طلاب جامعة الإسكندرية الأهلية</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              مساحة طلابية لقيادة المستقبل، دعم المبادرات، وتنمية مهارات طلاب جامعة الإسكندرية الأهلية.
+            </p>
+            <div class="hero-cta">
+              <a href="#activities" class="btn primary" data-i18n="hero.ctaActivities">الأنشطة</a>
+              <a href="#events" class="btn secondary" data-i18n="hero.ctaEvents">الفعاليات</a>
+            </div>
+            <div class="hero-tags">
+              <span><i class="fa-solid fa-users"></i><span data-i18n="hero.tag1">قيادة طلابية</span></span>
+              <span><i class="fa-solid fa-lightbulb"></i><span data-i18n="hero.tag2">ابتكار وتنمية</span></span>
+              <span><i class="fa-solid fa-handshake-angle"></i><span data-i18n="hero.tag3">خدمة مجتمعية</span></span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card">
+              <div class="hero-card-header">
+                <span data-i18n="hero.visualTitle">مجتمع طلابي نابض بالحياة</span>
+              </div>
+              <div class="hero-card-body">
+                <ul>
+                  <li data-i18n="hero.visualItem1">أندية طلابية متنوعة</li>
+                  <li data-i18n="hero.visualItem2">فعاليات على مدار العام</li>
+                  <li data-i18n="hero.visualItem3">فرق رياضية تنافسية</li>
+                  <li data-i18n="hero.visualItem4">خدمات رقمية للطلاب</li>
+                </ul>
+              </div>
+            </div>
+            <div class="hero-media-strip">
+              <div class="hero-media-tile media-photo">
+                <span>مساحة لصورة من الفعاليات الطلابية</span>
+              </div>
+              <div class="hero-media-tile media-video">
+                <span>مكان لفيديو تعريفي باتحاد الطلاب</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Statistics -->
+      <section class="section stats">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="stats.title">أرقام عن اتحاد الطلاب</h2>
+            <p data-i18n="stats.subtitle">
+              أرقام تعكس نشاط وفاعلية الحياة الطلابية في جامعة الإسكندرية الأهلية.
+            </p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-icon"><i class="fa-solid fa-user-graduate"></i></span>
+              <span class="stat-number" data-counter="8500">0</span>
+              <span class="stat-label" data-i18n="stats.students">عدد الطلاب</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-icon"><i class="fa-solid fa-people-group"></i></span>
+              <span class="stat-number" data-counter="24">0</span>
+              <span class="stat-label" data-i18n="stats.clubs">عدد الأندية</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-icon"><i class="fa-solid fa-calendar-star"></i></span>
+              <span class="stat-number" data-counter="120">0</span>
+              <span class="stat-label" data-i18n="stats.events">عدد الفعاليات</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-icon"><i class="fa-solid fa-trophy"></i></span>
+              <span class="stat-number" data-counter="12">0</span>
+              <span class="stat-label" data-i18n="stats.teams">عدد الفرق الرياضية</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Announcements -->
+      <section class="section announcements" id="announcements">
+        <div class="section-bg section-bg-2"></div>
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="announcements.title">الإعلانات</h2>
+            <p data-i18n="announcements.subtitle">
+              آخر المستجدات والإعلانات الهامة لطلاب جامعة الإسكندرية الأهلية.
+            </p>
+          </div>
+          <div class="cards-grid" id="announcements-list">
+            <!-- Filled by JavaScript from translations -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Events (Home preview + full section capabilities) -->
+      <section class="section events" id="events">
+        <div class="section-bg section-bg-3"></div>
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="events.title">الفعاليات</h2>
+            <p data-i18n="events.subtitle">
+              فعاليات قادمة، ورش عمل، و أنشطة طلابية أكاديمية وثقافية ورياضية على مدار العام.
+            </p>
+          </div>
+
+          <div class="events-filters">
+            <div class="input-group">
+              <label for="event-search" data-i18n="events.searchLabel">بحث عن فعالية</label>
+              <div class="input-with-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  type="text"
+                  id="event-search"
+                  data-i18n-placeholder="events.searchPlaceholder"
+                  placeholder="ابحث باسم الفعالية أو النوع..."
+                />
+              </div>
+            </div>
+            <div class="input-group">
+              <label for="event-filter" data-i18n="events.filterLabel">تصفية حسب النوع</label>
+              <select id="event-filter">
+                <option value="all" data-i18n="events.filterAll">كل الفعاليات</option>
+                <option value="academic" data-i18n="events.filterAcademic">أكاديمية</option>
+                <option value="cultural" data-i18n="events.filterCultural">ثقافية</option>
+                <option value="sports" data-i18n="events.filterSports">رياضية</option>
+                <option value="community" data-i18n="events.filterCommunity">مجتمعية</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="cards-grid" id="events-list">
+            <!-- Filled by JavaScript from translations -->
+          </div>
+        </div>
+      </section>
+
+      <!-- About Union -->
+      <section class="section about" id="about">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="about.title">عن اتحاد الطلاب</h2>
+            <p data-i18n="about.subtitle">
+              اتحاد طلاب جامعة الإسكندرية الأهلية هو الكيان الرسمي الممثل للطلاب، يعمل على دعم الأنشطة وتنمية مهارات الطلبة.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-block">
+              <h3 data-i18n="about.aboutTitle">نبذة عن الاتحاد</h3>
+              <p data-i18n="about.aboutText">
+                يسعى الاتحاد إلى خلق بيئة جامعية داعمة ومحفزة من خلال الأندية الطلابية، الفعاليات، والخدمات التي تعزز من تجربة الطالب الجامعية.
+              </p>
+            </div>
+            <div class="about-block">
+              <h3 data-i18n="about.visionTitle">الرؤية</h3>
+              <p data-i18n="about.visionText">
+                أن يكون اتحاد طلاب جامعة الإسكندرية الأهلية نموذجاً رائداً في العمل الطلابي، والتنمية القيادية، وخدمة المجتمع.
+              </p>
+            </div>
+            <div class="about-block">
+              <h3 data-i18n="about.missionTitle">الرسالة</h3>
+              <p data-i18n="about.missionText">
+                تمكين الطلاب من قيادة مبادراتهم، وتوفير منصات للتعلم، والإبداع، والمشاركة الفعّالة داخل الجامعة وخارجها.
+              </p>
+            </div>
+            <div class="about-block">
+              <h3 data-i18n="about.structureTitle">الهيكل التنظيمي</h3>
+              <p data-i18n="about.structureText">
+                يتكون الاتحاد من رئيس، نائب، وأمناء للجان المختلفة مثل اللجنة الثقافية، العلمية، الرياضية، الاجتماعية، والتطوير الرقمي.
+              </p>
+            </div>
+          </div>
+
+          <div class="section-subheader">
+            <h3 data-i18n="about.boardTitle">مجلس اتحاد الطلاب</h3>
+          </div>
+
+          <div class="cards-grid board-grid" id="board-list">
+            <!-- Filled by JavaScript from translations -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Faculties -->
+      <section class="section faculties" id="faculties">
+        <div class="section-bg section-bg-2"></div>
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="faculties.title">الكليات والبرامج في جامعة الإسكندرية الأهلية</h2>
+            <p data-i18n="faculties.subtitle">
+              تعرّف على الكليات المختلفة بالجامعة والمسارات التي يمكنك الانضمام لها، مع دور اتحاد الطلاب في دعم كل كلية.
+            </p>
+          </div>
+          <div class="cards-grid" id="faculties-list">
+            <!-- Filled by JavaScript from translations -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Activities / Clubs -->
+      <section class="section activities" id="activities">
+        <div class="section-bg section-bg-4"></div>
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="clubs.title">الأنشطة والأندية الطلابية</h2>
+            <p data-i18n="clubs.subtitle">
+              انضم إلى الأندية التي تناسب اهتماماتك وابدأ رحلتك في تطوير مهاراتك.
+            </p>
+          </div>
+          <div class="cards-grid" id="clubs-list">
+            <!-- Filled by JavaScript from translations -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Sports Teams -->
+      <section class="section sports" id="sports">
+        <div class="section-bg section-bg-5"></div>
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="sports.title">الفرق الرياضية</h2>
+            <p data-i18n="sports.subtitle">
+              فرق رياضية تمثل الجامعة في مختلف البطولات والمنافسات.
+            </p>
+          </div>
+          <div class="cards-grid" id="sports-list">
+            <!-- Filled by JavaScript from translations -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="section gallery" id="gallery">
+        <div class="section-bg section-bg-6"></div>
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="gallery.title">معرض الصور</h2>
+            <p data-i18n="gallery.subtitle">
+              لقطات من فعاليات وأنشطة اتحاد طلاب جامعة الإسكندرية الأهلية.
+            </p>
+          </div>
+          <div class="gallery-grid" id="gallery-grid">
+            <!-- Filled dynamically from assets/facebook_gallery.json -->
+          </div>
+        </div>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+          <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Close gallery">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="lightbox-img placeholder-img" id="lightbox-img"></div>
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Student Services -->
+      <section class="section services" id="services">
+        <div class="section-bg section-bg-1"></div>
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="services.title">خدمات الطلاب</h2>
+            <p data-i18n="services.subtitle">
+              نماذج رقمية لتسهيل إجراءاتك الطلابية دون الحاجة إلى المعاملات الورقية.
+            </p>
+          </div>
+
+          <!-- Unified service form -->
+          <div class="unified-form-wrap">
+            <form class="service-form unified-form" id="unified-service-form" novalidate>
+              <div class="form-type-selector">
+                <label class="form-type-label" data-i18n="services.unified.label">
+                  ماذا تريد أن تسجّل؟
+                </label>
+                <div class="form-type-options">
+                  <label class="form-type-opt">
+                    <input type="radio" name="service-type" value="activity" />
+                    <span data-i18n="services.activity.title">تسجيل نشاط</span>
+                  </label>
+                  <label class="form-type-opt">
+                    <input type="radio" name="service-type" value="complaint" />
+                    <span data-i18n="services.complaint.title">تقديم شكوى</span>
+                  </label>
+                  <label class="form-type-opt">
+                    <input type="radio" name="service-type" value="suggestion" />
+                    <span data-i18n="services.suggestion.title">تقديم اقتراح</span>
+                  </label>
+                  <label class="form-type-opt">
+                    <input type="radio" name="service-type" value="event" />
+                    <span data-i18n="services.event.title">التسجيل في فعالية</span>
+                  </label>
+                </div>
+                <p class="form-type-desc" id="form-type-desc" data-i18n="services.activity.desc"></p>
+              </div>
+
+              <div class="form-body">
+                <div class="form-group">
+                  <label for="svc-name" data-i18n="services.common.fullName">الاسم الكامل</label>
+                  <input id="svc-name" type="text" required />
+                  <span class="error-message"></span>
+                </div>
+                <div class="form-group">
+                  <label for="svc-id" data-i18n="services.common.studentId">الرقم الجامعي</label>
+                  <input id="svc-id" type="text" required />
+                  <span class="error-message"></span>
+                </div>
+                <div class="form-group">
+                  <label for="svc-faculty" data-i18n="services.common.faculty">الكلية</label>
+                  <select id="svc-faculty" required>
+                    <option value="">اختر الكلية</option>
+                    <option>كلية الهندسة</option>
+                    <option>كلية الحاسبات وعلوم البيانات</option>
+                    <option>كلية إدارة الأعمال</option>
+                    <option>كلية الإعلام الرقمي</option>
+                    <option>كلية طب الأسنان</option>
+                    <option>كلية الطب البشري</option>
+                  </select>
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group form-group-extra" id="group-activity">
+                  <label for="svc-activity-title" data-i18n="services.activity.activityTitle">عنوان النشاط</label>
+                  <input id="svc-activity-title" type="text" />
+                  <span class="error-message"></span>
+                </div>
+                <div class="form-group form-group-extra" id="group-activity-details">
+                  <label for="svc-activity-details" data-i18n="services.activity.details">وصف النشاط</label>
+                  <textarea id="svc-activity-details" rows="3"></textarea>
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group form-group-extra" id="group-complaint">
+                  <label for="svc-complaint-details" data-i18n="services.complaint.details">تفاصيل الشكوى</label>
+                  <textarea id="svc-complaint-details" rows="3"></textarea>
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group form-group-extra" id="group-suggestion">
+                  <label for="svc-suggestion-details" data-i18n="services.suggestion.details">نص الاقتراح</label>
+                  <textarea id="svc-suggestion-details" rows="3"></textarea>
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group form-group-extra" id="group-event">
+                  <label for="svc-event-name" data-i18n="services.event.eventName">اسم الفعالية</label>
+                  <input id="svc-event-name" type="text" />
+                  <span class="error-message"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn primary" data-i18n="services.common.submit">
+                إرسال الطلب
+              </button>
+              <div class="form-success" id="unified-form-success"></div>
+            </form>
+          </div>
+
+          <!-- Payments & Fees sub-section -->
+          <div class="section-subheader payments-subheader">
+            <h3 data-i18n="services.payments.title">قسم الرسوم والمدفوعات</h3>
+            <p data-i18n="services.payments.subtitle">
+              معلومات واضحة حول الرسوم الدراسية، طرق الدفع، وخدمات الدعم المالي بالتنسيق مع إدارة الجامعة.
+            </p>
+          </div>
+
+          <div class="payments-grid">
+            <article class="card payments-card">
+              <div class="card-header">
+                <h3 class="card-title" data-i18n="services.payments.tuitionTitle">
+                  الرسوم الدراسية والجداول الزمنية
+                </h3>
+              </div>
+              <p class="card-description" data-i18n="services.payments.tuitionDesc">
+                تعرّف على ملخص الرسوم الدراسية، مواعيد السداد، والغرامات في حال التأخير، مع روابط للسياسة الرسمية للجامعة.
+              </p>
+              <div class="card-footer">
+                <span class="badge outline" data-i18n="services.payments.tuitionBadge">
+                  رابط إلى موقع الجامعة الرسمي
+                </span>
+              </div>
+            </article>
+
+            <article class="card payments-card">
+              <div class="card-header">
+                <h3 class="card-title" data-i18n="services.payments.onlineTitle">
+                  بوابة الدفع الإلكتروني
+                </h3>
+              </div>
+              <p class="card-description" data-i18n="services.payments.onlineDesc">
+                استخدم بوابة الدفع الإلكتروني المعتمدة من الجامعة لسداد الرسوم بأمان. يمكن إدراج رابط المنصة الرسمية هنا.
+              </p>
+              <div class="card-footer">
+                <span class="badge" data-i18n="services.payments.onlineBadge">
+                  دفع إلكتروني آمن
+                </span>
+              </div>
+            </article>
+
+            <article class="card payments-card">
+              <div class="card-header">
+                <h3 class="card-title" data-i18n="services.payments.supportTitle">
+                  الاستفسار والدعم المالي
+                </h3>
+              </div>
+              <p class="card-description" data-i18n="services.payments.supportDesc">
+                تواصل مع فريق اتحاد الطلاب لطرح أسئلة حول الجداول الزمنية للدفع، خطط التقسيط، أو توضيح إيصالات السداد.
+              </p>
+              <div class="card-footer">
+                <span class="badge outline" data-i18n="services.payments.supportBadge">
+                  دعم وإرشاد للطلاب
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI Assistant & Digital Tools -->
+      <section class="section ai-section" id="ai">
+        <div class="section-bg section-bg-3"></div>
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="ai.title">المساعد الذكي وأدوات الطلاب</h2>
+            <p data-i18n="ai.subtitle">
+              مزايا رقمية مدعومة بالذكاء الاصطناعي لمساعدتك في الدراسة، الأنشطة، والتنظيم.
+            </p>
+          </div>
+          <div class="cards-grid" id="ai-features-list">
+            <!-- Filled by JavaScript from translations -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section contact" id="contact">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="contact.title">تواصل معنا</h2>
+            <p data-i18n="contact.subtitle">
+              يسعدنا تواصلك معنا للإجابة على استفساراتك ومشاركة ملاحظاتك.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name" data-i18n="contact.form.name">الاسم الكامل</label>
+                <input id="contact-name" type="text" required />
+                <span class="error-message"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email" data-i18n="contact.form.email">البريد الإلكتروني</label>
+                <input id="contact-email" type="email" required />
+                <span class="error-message"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-subject" data-i18n="contact.form.subject">الموضوع</label>
+                <input id="contact-subject" type="text" required />
+                <span class="error-message"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-message" data-i18n="contact.form.message">الرسالة</label>
+                <textarea id="contact-message" rows="4" required></textarea>
+                <span class="error-message"></span>
+              </div>
+              <button type="submit" class="btn primary" data-i18n="contact.form.send">
+                إرسال
+              </button>
+              <div class="form-success" data-i18n="contact.form.success"></div>
+            </form>
+
+            <div class="contact-info">
+              <div class="info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <span class="info-label" data-i18n="contact.info.email">البريد الإلكتروني</span>
+                  <span class="info-value">student.union@anu.edu.eg</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <span class="info-label" data-i18n="contact.info.phone">رقم الهاتف</span>
+                  <span class="info-value">+20 3 123 4567</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <span class="info-label" data-i18n="contact.info.location">الموقع</span>
+                  <span class="info-value" data-i18n="contact.info.locationValue">
+                    جامعة الإسكندرية الأهلية - الإسكندرية، مصر
+                  </span>
+                </div>
+              </div>
+
+              <div class="map-placeholder" aria-label="University location map">
+                <i class="fa-solid fa-map"></i>
+                <span>موقع جامعة الإسكندرية الأهلية على الخريطة:</span>
+              </div>
+              <div style="margin-top:8px; border-radius:16px; overflow:hidden; border:1px solid rgba(148,163,184,0.5);">
+                <iframe
+                  title="Alexandria National University map"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3452.624157286827!2d29.958!3d31.214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sAlexandria%20National%20University!5e0!3m2!1sen!2seg!4v1700000000000"
+                  width="100%"
+                  height="220"
+                  style="border:0;"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+
+              <div class="social-links">
+                <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="#" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#" aria-label="YouTube">
+                  <i class="fa-brands fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-block">
+          <div class="logo">
+            <span class="logo-mark">ANU</span>
+            <span class="logo-text" data-i18n="siteName">
+              اتحاد طلاب جامعة الإسكندرية الأهلية
+            </span>
+          </div>
+          <p class="footer-text" data-i18n="footer.text">
+            اتحاد طلاب جامعة الإسكندرية الأهلية هو الصوت الرسمي للطلاب، يعمل على تمكينهم ودعم مشروعاتهم ومبادراتهم في بيئة جامعية مبتكرة.
+          </p>
+        </div>
+        <div class="footer-block">
+          <h4 data-i18n="footer.linksTitle">روابط سريعة</h4>
+          <ul>
+            <li><a href="#about" data-i18n="nav.union">اتحاد الطلاب</a></li>
+            <li><a href="#activities" data-i18n="nav.activities">الأنشطة</a></li>
+            <li><a href="#sports" data-i18n="nav.sports">الفرق الرياضية</a></li>
+            <li><a href="#events" data-i18n="nav.events">الفعاليات</a></li>
+            <li><a href="#services" data-i18n="nav.services">خدمات الطلاب</a></li>
+          </ul>
+        </div>
+        <div class="footer-block">
+          <h4 data-i18n="footer.contactTitle">بيانات الاتصال</h4>
+          <p><i class="fa-solid fa-envelope"></i> student.union@anu.edu.eg</p>
+          <p><i class="fa-solid fa-phone"></i> +20 3 123 4567</p>
+          <p data-i18n="contact.info.locationValue">
+            جامعة الإسكندرية الأهلية - الإسكندرية، مصر
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <span data-i18n="footer.copyright">
+            © جميع الحقوق محفوظة لاتحاد طلاب جامعة الإسكندرية الأهلية
+          </span>
+          <span data-i18n="footer.madeWith">
+            صُمم بواجهة عصرية تدعم العربية والإنجليزية.
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Chatbot Floating Button -->
+    <button class="chatbot-toggle" id="chatbot-toggle" aria-label="Open chatbot">
+      <i class="fa-solid fa-comments"></i>
+    </button>
+
+    <!-- Chatbot Window -->
+    <div class="chatbot" id="chatbot">
+      <div class="chatbot-header">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <div class="chatbot-avatar">
+            <img src="logo.jpg" alt="ANU Student Union Assistant" />
+          </div>
+          <div class="chatbot-header-main">
+          <h3 data-i18n="chatbot.title">مساعد اتحاد طلاب ANU</h3>
+          <p data-i18n="chatbot.subtitle">اسأل عن الأنشطة، الفعاليات، الأندية والخدمات.</p>
+          <div class="chatbot-status">
+            <span class="status-dot"></span>
+            <span class="status-text" data-i18n="chatbot.statusOnline">متصل - يستجيب لاستفساراتك الآن</span>
+          </div>
+          </div>
+        </div>
+        <button class="chatbot-close" id="chatbot-close" aria-label="Close chatbot">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages">
+        <!-- Messages injected by JavaScript -->
+      </div>
+      <div class="chatbot-quick-prompts" id="chatbot-quick-prompts">
+        <!-- Filled by JavaScript with suggested questions -->
+      </div>
+      <div class="chatbot-input-area">
+        <div class="chatbot-input-wrapper">
+          <textarea
+            id="chatbot-input"
+            rows="1"
+            data-i18n-placeholder="chatbot.placeholder"
+            placeholder="اكتب سؤالك هنا واضغط إدخال للإرسال..."
+          ></textarea>
+          <button id="chatbot-send" class="chatbot-send" aria-label="Send message">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+        <div class="chatbot-footer-text" data-i18n="chatbot.disclaimer">
+          يتم الاتصال مباشرة بواجهة برمجة تطبيقات Groq. برجاء إضافة مفتاح API في ملف JavaScript.
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+
